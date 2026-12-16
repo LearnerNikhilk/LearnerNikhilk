@@ -9,6 +9,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-kushwaha-192bb7283)
 [![GitHub](https://img.shields.io/badge/GitHub-LearnerNikhilk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LearnerNikhilk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://muse.ai/s/nikhil-kushwaha-portfolio-gt9fxn79xy3xn8/numqlomkqml_Bz4oOcq-AOk-JUroLpu6aw2MsceM0kQ)
 
 </div>
 
