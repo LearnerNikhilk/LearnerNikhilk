@@ -1,70 +1,73 @@
-<div align="center">
-
 # Hi, I'm Nikhil Kushwaha 👋
 
-### Data Analyst | Python • SQL • Power BI • Tableau
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Data+Analyst+%7C+Python+%26+SQL;Power+BI+%26+Tableau+Dashboards;DSA+Commit45+%E2%80%94+Day+1+Complete;Turning+Data+into+Decisions)
 
-**B.Tech CSE (Data Science) @ LNCT Excellence, Bhopal (2024–2028)**
-*Turning raw data into dashboards and decisions 📊*
+**Data Analyst · Python & SQL (HackerRank Gold) · Power BI · AWS Academy Graduate**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-kushwaha-192bb7283)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-kushwaha-192bb7283/)
 [![GitHub](https://img.shields.io/badge/GitHub-LearnerNikhilk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LearnerNikhilk)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://learnernikhilk.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://learnernikhilk.github.io/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-SQL_Gold-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)
 
-</div>
+## 👤 About Me
 
----
+```yaml
+name: Nikhil Kushwaha
+location: Bhopal, Madhya Pradesh, India
+education: B.Tech CSE (Data Science), LNCT Excellence (2024–2028)
+focus: Data Analysis, BI Dashboards, Machine Learning, AI Automation
+currently: takeUforward Commit45 DSA Challenge (1 Jan – 14 Feb 2027)
+looking_for: Remote Data Analyst / BI Analyst Internship
+```
 
-## 🚀 About Me
+## 🎯 Current Focus
 
-- 🎓 B.Tech Computer Science (Data Science) student at **LNCT Excellence, Bhopal**
-- 📊 Aspiring **Data Analyst / BI Analyst** — I clean, explore, and visualize data to find the story inside it
-- 🥇 **HackerRank SQL Gold / Advanced** badge holder
-- 💼 AI/ML Virtual Intern @ **Cisco Networking Academy** · Data simulations with **Tata** & **Deloitte Australia**
-- 🔭 Currently looking for **remote Data Analyst / BI Analyst internships**
+| Area | What I'm doing |
+|---|---|
+| 🧩 DSA | Commit45 — 180 problems in 45 days · Day 1 complete (4/4, 80 pts) |
+| 📊 BI & Analytics | SQL, Power BI, Tableau dashboards |
+| 🤖 ML & AI | Scikit-Learn, LLM APIs, AI agents |
+| ☁️ Cloud | AWS Academy — Cloud Architecting & Data Pipelines |
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+**Languages & Querying:** Python · SQL (PostgreSQL, MySQL)
+**Data Analysis & BI:** Power BI · Tableau · Excel · Pandas · NumPy · EDA
+**ML & AI:** Scikit-Learn · Random Forest · K-Means · RFM · LLM APIs · Pydantic · Hugging Face Transformers
+**Tools:** Streamlit · Plotly · Git · GitHub · Jupyter · FastAPI
 
-## 📌 Featured Projects
+## 🏅 Featured Certifications
 
-| Project | What it does | Tools |
-|---|---|---|
-| 🛍️ **Customer Shopping Behavior Analytics** | Analysed **3,900 transactions** to uncover buying patterns and revenue drivers | SQL · Power BI |
-| 🛒 **SmartCart** | Customer segmentation using **RFM analysis + K-Means clustering** | Python · Pandas · Scikit-Learn |
-| ❤️ **Health Risk Classifier** | Random Forest model predicting health risk with **93.7% accuracy** | Python · Scikit-Learn |
-| 🧠 **fMRI-to-3D Decoder** | Decoded brain activity into 3D representations — **60.05%** vs 48.76% baseline | Python · ML |
+| AWS Cloud Architecting | AWS Cloud Data Pipeline Builder | HackerRank SQL (Advanced) | Mastering Power BI |
+|---|---|---|---|
+| AWS Academy · Dec 2026 | AWS Academy · Dec 2026 | HackerRank · Jan 2026 | Skill India Digital Hub · Sep 2026 |
 
-## 💼 Experience
+**Additional (13):** AWS Cloud Foundations · Cisco Data Analytics Essentials · Cisco Python Essentials 1 & 2 · HackerRank Problem Solving (Intermediate) · HackerRank SQL (Basic) · Databricks SQL Analytics & BI · Infosys Applied Generative AI · NASSCOM ChatGPT & Prompt Engineering · Google Cloud Introduction to Data Analytics · Google Play Academy · Tata Data Visualisation Simulation · Deloitte Australia Data Analytics Simulation
 
-- **Cisco Networking Academy** — AI/ML Virtual Intern *(Apr–Jun 2026)*
-- **Tata** — Data Visualisation Virtual Experience (Forage)
-- **Deloitte Australia** — Data Analytics Virtual Experience (Forage)
+## 🚀 Featured Projects
 
-## 📈 GitHub Stats
+| Customer Shopping Behavior Analytics | SmartCart |
+|---|---|
+| SQL + Power BI on 3,900 transactions | RFM + K-Means customer segmentation |
+| [Repo](https://github.com/LearnerNikhilk/Customer_Behavior_analysis) | [Repo](https://github.com/LearnerNikhilk/SmartCart-E-commerce-Customer-Clustering-System) |
 
-<div align="center">
+| Autonomous Lead Enrichment Agent | fMRI-to-3D Decoder |
+|---|---|
+| Python, LLM APIs, Pydantic, web scraping | 60.05% vs 48.76% baseline, Streamlit + Plotly |
+| [Repo](https://github.com/LearnerNikhilk/lead-enrichment-agent) | [Repo](https://github.com/LearnerNikhilk/fmri-3d-reconstruction) |
 
-![Nikhil's GitHub stats](https://github-readme-stats.vercel.app/api?username=LearnerNikhilk&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LearnerNikhilk&layout=compact&theme=tokyonight&hide_border=true)
+## 📊 GitHub Stats
 
-</div>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LearnerNikhilk&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LearnerNikhilk&layout=compact&theme=github_dark&hide_border=true)
+![Streak](https://streak-stats.demolab.com/?user=LearnerNikhilk&theme=github-dark-blue&hide_border=true)
 
----
+## 🧩 DSA — Commit45
 
-<div align="center">
+Day 1 ✅ Majority Element I & II · Kadane's Algorithm · Maximum Product Subarray — 4/180 solved, 80 points. Updating daily till 14 Feb 2027. #Commit45WithTUF
 
-⭐ *Open to remote Data Analyst / BI Analyst internships — let's connect on [LinkedIn](https://www.linkedin.com/in/nikhil-kushwaha-192bb7283)!*
+## 📈 Contribution Graph
 
-</div>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LearnerNikhilk&theme=github-dark&hide_border=true)
+
+![Profile Views](https://komarev.com/ghpvc/?username=LearnerNikhilk&color=blueviolet&style=flat-square)
