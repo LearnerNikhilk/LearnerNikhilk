@@ -58,8 +58,8 @@ looking_for: Remote Data Analyst / BI Analyst Internship
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LearnerNikhilk&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LearnerNikhilk&layout=compact&theme=github_dark&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LearnerNikhilk&theme=github_dark)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LearnerNikhilk&theme=github_dark)
 ![Streak](https://streak-stats.demolab.com/?user=LearnerNikhilk&theme=github-dark-blue&hide_border=true)
 
 ## 🧩 DSA — Commit45
