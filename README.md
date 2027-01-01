@@ -66,6 +66,10 @@ looking_for: Remote Data Analyst / BI Analyst Internship
 
 Day 1 ✅ Majority Element I & II · Kadane's Algorithm · Maximum Product Subarray — 4/180 solved, 80 points. Updating daily till 14 Feb 2027. #Commit45WithTUF
 
+[![LeetCode](https://img.shields.io/badge/LeetCode-Nikhil__Kushwaha__-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Nikhil_Kushwaha_/)
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Nikhil_Kushwaha_?theme=dark&font=JetBrains%20Mono&ext=heatmap)
+
 ## 📈 Contribution Graph
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LearnerNikhilk&theme=github-dark&hide_border=true)
