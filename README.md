@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil Kushwaha 👋
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Data+Analyst+%7C+Python+%26+SQL;Power+BI+%26+Tableau+Dashboards;DSA+Commit45+%E2%80%94+Day+1+Complete;Turning+Data+into+Decisions)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Data+Analyst+%7C+Python+%26+SQL;Power+BI+%26+Tableau+Dashboards;DSA+%26+LeetCode+Practice;Turning+Data+into+Decisions)
 
 **Data Analyst · Python & SQL (HackerRank Gold) · Power BI · AWS Academy Graduate**
 
@@ -16,7 +16,7 @@ name: Nikhil Kushwaha
 location: Bhopal, Madhya Pradesh, India
 education: B.Tech CSE (Data Science), LNCT Excellence (2024–2028)
 focus: Data Analysis, BI Dashboards, Machine Learning, AI Automation
-currently: takeUforward Commit45 DSA Challenge (1 Jan – 14 Feb 2027)
+currently: Practicing DSA on LeetCode
 looking_for: Remote Data Analyst / BI Analyst Internship
 ```
 
@@ -24,7 +24,7 @@ looking_for: Remote Data Analyst / BI Analyst Internship
 
 | Area | What I'm doing |
 |---|---|
-| 🧩 DSA | Commit45 — 180 problems in 45 days · Day 1 complete (4/4, 80 pts) |
+| 🧩 DSA | LeetCode — 58 problems solved (Easy 25, Medium 28, Hard 5) |
 | 📊 BI & Analytics | SQL, Power BI, Tableau dashboards |
 | 🤖 ML & AI | Scikit-Learn, LLM APIs, AI agents |
 | ☁️ Cloud | AWS Academy — Cloud Architecting & Data Pipelines |
@@ -62,9 +62,7 @@ looking_for: Remote Data Analyst / BI Analyst Internship
 ![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LearnerNikhilk&theme=github_dark)
 ![Streak](https://streak-stats.demolab.com/?user=LearnerNikhilk&theme=github-dark-blue&hide_border=true)
 
-## 🧩 DSA — Commit45
-
-Day 1 ✅ Majority Element I & II · Kadane's Algorithm · Maximum Product Subarray — 4/180 solved, 80 points. Updating daily till 14 Feb 2027. #Commit45WithTUF
+## 🧩 DSA — LeetCode
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-Nikhil__Kushwaha__-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Nikhil_Kushwaha_/)
 
